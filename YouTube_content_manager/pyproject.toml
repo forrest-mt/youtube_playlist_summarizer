@@ -1,0 +1,28 @@
+[project]
+name = "youtube-playlist-summarizer"
+version = "1.0.0"
+description = "AI-powered YouTube playlist summarizer with beautiful web interface"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+    {name = "YouTube Playlist Summarizer Team"}
+]
+license = {file = "LICENSE"}
+keywords = ["youtube", "ai", "summarization", "streamlit", "openai", "transcripts"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+]
+dependencies = [
+    "yt-dlp>=2023.12.30",
+    "youtube-transcript-api>=0.6.2",
+    "openai>=1.51.0",
+    "streamlit>=1.28.0",
+    "python-dotenv>=1.0.0",
+    "google-api-python-client>=2.100.0",
+]
